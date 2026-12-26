@@ -1,0 +1,22 @@
+# Goes into the public site's repository as .github/workflows/night-run.yml (on its main branch).
+# Each night it wakes the editor's server, which collects every cinema, rebuilds the site and publishes it.
+# Needs: the repository variable EDITOR_URL (e.g. https://brief-glimpses.fly.dev) and the secret NIGHT_TOKEN (the same as on the server).
+name: Night run
+on:
+  schedule:
+    - cron: "30 4 * * *"   # 05:30 in Vienna in winter, 06:30 in summer
+  workflow_dispatch:       # "Run workflow" in the Actions tab starts it by hand
+permissions: {}
+jobs:
+  night:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Collect, rebuild and publish
+        env:
+          EDITOR_URL: ${{ vars.EDITOR_URL }}
+          NIGHT_TOKEN: ${{ secrets.NIGHT_TOKEN }}
+        run: |
+          curl -sS -N --fail --retry 3 --retry-all-errors --max-time 1500 -X POST \
+            -H "Authorization: Bearer $NIGHT_TOKEN" "$EDITOR_URL/night" | tee night.log
+          tail -n 1 night.log | grep -qx done
