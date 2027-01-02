@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brief Glimpses//Vienna screenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:screening-754-202612261430@brief-glimpses.github.io
+DTSTAMP:20270102T051627Z
+DTSTART:20261226T133000Z
+DTEND:20261226T153000Z
+SUMMARY:Weihnachten der Tiere at Votiv Kino
+LOCATION:Votiv Kino\, Währinger Straße 12\, 1090 Wien
+GEO:48.21682;16.35987
+URL:https://brief-glimpses.github.io/brief-glimpses/films/weihnachten-der-t
+ iere-2024/
+DESCRIPTION:Weihnachten der Tiere (Caroline Attia\, Camille Alméras\, Ceyl
+ an Beyoglu\, Oleysha Shchukina\, Haruna Kishi\, Natalia Chernysheva\, 2024
+ )\nDF (German audio)\, Nonstop\nLength not stated by the cinema: two hours
+  are blocked in your calendar.\nFilm page: https://brief-glimpses.github.i
+ o/brief-glimpses/films/weihnachten-der-tiere-2024/\nCinema page: https://w
+ ww.votivkino.at/film/weihnachten-der-tiere/\nTickets: https://www.votivkin
+ o.at/t/?show=402024\nTimes can change: check the cinema’s own programme.
+  Chosen by Brief Glimpses.
+END:VEVENT
+END:VCALENDAR

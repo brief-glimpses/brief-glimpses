@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" preserveAspectRatio="none">
+<!-- The red pencil frame of Sara's note: four strokes drawn by hand, a little uneven, overshooting at the corners. -->
+<g fill="none" stroke="#e11d48" stroke-width="3.2" stroke-linecap="round" vector-effect="non-scaling-stroke">
+<path d="M14 9 C 90 6, 180 11, 262 7 S 360 9, 391 12" vector-effect="non-scaling-stroke"/>
+<path d="M389 4 C 393 50, 388 104, 392 150 S 389 186, 391 196" vector-effect="non-scaling-stroke"/>
+<path d="M396 191 C 310 194, 230 189, 150 193 S 40 190, 6 192" vector-effect="non-scaling-stroke"/>
+<path d="M9 197 C 6 150, 11 96, 7 52 S 9 18, 8 3" vector-effect="non-scaling-stroke"/>
+</g></svg>

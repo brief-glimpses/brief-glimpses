@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brief Glimpses//Vienna screenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:screening-45-202612291500@brief-glimpses.github.io
+DTSTAMP:20270102T051627Z
+DTSTART:20261229T140000Z
+DTEND:20261229T160000Z
+SUMMARY:Prinzessin Mononoke at Filmcasino
+LOCATION:Filmcasino\, Margaretenstraße 78\, 1050 Wien
+GEO:48.1923;16.3598
+URL:https://brief-glimpses.github.io/brief-glimpses/films/prinzessin-monono
+ ke-1997/
+DESCRIPTION:Prinzessin Mononoke (Hayao Miyazaki\, 1997)\nJapan. OV. + Engl.
+  subtitles\, Nonstop\n29.12. Japan. OV. + Engl. subtitles 3.1. Japan. OV. 
+ mit dt. UT.\nLength not stated by the cinema: two hours are blocked in you
+ r calendar.\nFilm page: https://brief-glimpses.github.io/brief-glimpses/fi
+ lms/prinzessin-mononoke-1997/\nCinema page: https://www.filmcasino.at/film
+ /mononoke/\nTimes can change: check the cinema’s own programme. Chosen b
+ y Brief Glimpses.
+END:VEVENT
+END:VCALENDAR

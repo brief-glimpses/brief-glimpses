@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinema screenings near you in Vienna, today and this week | Brief Glimpses</title><meta name="description" content="Chosen screenings in Vienna starting soon, with a map: find what is on near you today, tomorrow or this week."><meta property="og:title" content="Cinema screenings near you in Vienna, today and this week | Brief Glimpses">
+<meta property="og:description" content="Chosen screenings in Vienna starting soon, with a map: find what is on near you today, tomorrow or this week."><meta property="og:type" content="website"><meta name="robots" content="noindex"><link rel="canonical" href="https://brief-glimpses.github.io/brief-glimpses/near-me/"><meta property="og:url" content="https://brief-glimpses.github.io/brief-glimpses/near-me/"><meta property="og:image" content="https://brief-glimpses.github.io/brief-glimpses/logo.png">
+
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#0b0d0e"><link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../icon-192.png"><link rel="preload" href="../fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css"><link rel="icon" href="../logo.png"><link rel="stylesheet" href="../map/leaflet.css"></head>
+<body class="near-me"><a class="skip" href="#main">Skip to the content</a>
+<header><div class="mast"><a class="site" href="../"><img src="../logo.png" alt="" width="44" height="44"><span>Brief Glimpses</span></a><p class="from">As I was moving ahead, occasionally I saw brief glimpses of beauty</p></div>
+<nav class="top" aria-label="Site"><a href="../near-me/" aria-current="page">Near me</a><a href="../guides/"><span class="long">Monthly guides</span><span class="short">Guides</span></a><a href="../cinemas/">Cinemas</a><a href="../film-clubs/">Film clubs</a></nav><a class="exit" href="https://briefglimpses.substack.com/subscribe?utm_source=vienna_tracker&amp;utm_medium=website&amp;utm_campaign=near-me" data-goatcounter-click="subscribe/near-me">Subscribe<span class="long"> to Brief Glimpses</span></a></header>
+<main id="main"><h1>What’s on near you</h1>
+<p class="lede-s">Chosen screenings, soonest first. Share your location to sort them by distance; it stays on your phone.</p>
+<div class="near">
+<form id="near" class="near-controls" hidden>
+<fieldset class="span-when"><legend>Starting</legend>
+<label><input type="radio" name="when" value="soon"><span>Next 3 hours</span></label>
+<label><input type="radio" name="when" value="today" checked><span>Today</span></label>
+<label><input type="radio" name="when" value="tomorrow"><span>Tomorrow</span></label>
+<label><input type="radio" name="when" value="week"><span>This week</span></label></fieldset>
+<div class="start-from"><button type="button" id="locate" class="exit">Use my location</button>
+<label><span class="sr">Or start from a cinema</span><select id="origin"><option value="">or start from a cinema</option></select></label></div>
+
+<p id="where" class="where-note" role="status"></p>
+</form>
+<div class="map-wrap" hidden><a class="skip" href="#near-list">Skip the map</a><div id="map" role="region" aria-label="Map of the cinemas and places in the table. The table holds the same information."></div>
+<p id="only" class="only" hidden></p>
+<p class="map-key"><span><span class="pin-k"></span> Cinema</span> <span><span class="pin-k club"></span> Film club or other place</span> <span>Numbers count the screenings in the table.</span></p></div>
+<div class="table-wrap" id="near-list" tabindex="-1"><p id="near-count" class="count" role="status"></p>
+<table class="near-table"><caption class="sr">Chosen screenings, with start time, film, place and distance</caption>
+<thead><tr><th scope="col">Starts</th><th scope="col">Film and place</th><th scope="col" class="d">Away</th></tr></thead>
+<tbody></tbody></table>
+<p id="near-none" class="empty" hidden>Nothing chosen starts then. <button type="button" class="link" data-when="week">See this week</button></p>
+</div></div>
+<script type="application/json" id="places">{}</script>
+<script type="application/json" id="tiles">{"key": ""}</script></main>
+<footer><p>Screening details are subject to change. Please check the cinema’s own programme for the latest times, ticket availability and language information.</p>
+<p class="again"><a class="exit" href="https://briefglimpses.substack.com/subscribe?utm_source=vienna_tracker&amp;utm_medium=website&amp;utm_campaign=near-me" data-goatcounter-click="subscribe/near-me">Subscribe<span class="long"> to Brief Glimpses</span></a></p>
+<p class="nav"><a href="../">Coming up</a> <a href="../near-me/">Near me</a> <a href="../guides/">Monthly guides</a> <a href="../cinemas/">Cinemas</a> <a href="../film-clubs/">Film clubs</a></p><ul class="social" aria-label="Elsewhere"><li><a href="https://briefglimpses.substack.com/?utm_source=vienna_tracker&amp;utm_medium=website&amp;utm_campaign=near-me" rel="noopener me" title="Brief Glimpses on Substack" data-goatcounter-click="footer/substack"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg><span class="sr">Brief Glimpses on Substack</span></a></li></ul><p class="credits">Chosen and written by Sara Gazini.</p></footer>
+<script src="../app.js" defer></script><script src="../map/leaflet.js" defer></script><script src="../tiles.js" defer></script><script src="../near.js" defer></script>
+<script>if("serviceWorker"in navigator&&location.protocol==="https:")navigator.serviceWorker.register("../sw.js")</script></body></html>

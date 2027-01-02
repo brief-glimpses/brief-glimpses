@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brief Glimpses//Vienna screenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:screening-247-202612261600@brief-glimpses.github.io
+DTSTAMP:20270102T051627Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Der Eisbärkönig at Metro Kinokulturhaus
+LOCATION:Metro Kinokulturhaus\, Johannesgasse 4\, 1010 Wien
+GEO:48.20498;16.37195
+URL:https://brief-glimpses.github.io/brief-glimpses/films/der-eisb-rk-nig-1
+ 991/
+DESCRIPTION:Der Eisbärkönig (Ola Solum\, 1991)\nDeutsche Fassung\, 35mm\,
+  Nonstop\nLength not stated by the cinema: two hours are blocked in your c
+ alendar.\nFilm page: https://brief-glimpses.github.io/brief-glimpses/films
+ /der-eisb-rk-nig-1991/\nCinema page: https://www.filmarchiv.at/de/kino/fil
+ m/sc_034zihnaVOC1alueZaRp3B\nTimes can change: check the cinema’s own pr
+ ogramme. Chosen by Brief Glimpses.
+END:VEVENT
+END:VCALENDAR

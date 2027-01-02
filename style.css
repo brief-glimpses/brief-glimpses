@@ -1,0 +1,219 @@
+/* Brief Glimpses: Sara's words, pictures, handwriting and red, set like a printed repertory programme.
+   Paper and ink carry the page. Red is Sara's own (her Substack and the pencil frame of her note) and means: her choice, or go.
+   Newsreader (serif) is her voice: headlines, her letter, film titles. Helvetica is the programme: times, places, labels. */
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+:root{--paper:#f5f2ec;--ink:#161412;--soft:#5c5650;--rule:#d6cfc4;--edge:#7a736b;--exit:#be123c;--on-exit:#fff;--field:#fffdf9;--pencil:#e11d48;
+--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+--s1:.9375rem;--s2:1rem;--s3:1.25rem;--s4:2rem;--s5:3.5rem;--gap:1.5rem;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--paper:#121011;--ink:#ede8e1;--soft:#aaa29a;--rule:#36302c;--edge:#7d756e;--exit:#fb7185;--on-exit:#1a0508;--field:#1c1a1a;--pencil:#fb7185}}
+*{box-sizing:border-box}html{scroll-padding-top:1rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif}
+header,main,footer{max-width:68rem;margin:0 auto;padding:0 1rem}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{color:var(--exit)}
+:focus-visible{outline:3px solid var(--exit);outline-offset:2px}
+p,h1,h2,h3{margin:0}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+header{display:flex;flex-wrap:wrap;gap:.75rem var(--gap);justify-content:space-between;align-items:center;padding-top:1rem;padding-bottom:1rem}
+.mast{display:grid;gap:.1rem;margin-right:auto}.site{font-weight:700;text-decoration:none;display:flex;align-items:center;gap:.6rem;font-size:var(--s3);letter-spacing:-.01em}.site img{width:2.75rem;height:2.75rem;object-fit:contain;background:#fff;box-shadow:0 0 0 1px var(--rule);flex:none}.from{color:var(--soft);font-size:var(--s1)}
+.top{display:flex;gap:1.25rem;font-size:var(--s2)}.top a{text-decoration:none;padding:.6rem 0;border-bottom:3px solid transparent}.top a[aria-current]{border-color:var(--ink);font-weight:700}
+.exit{display:inline-block;background:var(--exit);color:var(--on-exit);font-weight:700;text-decoration:none;padding:.7rem 1rem}
+.exit:hover{color:var(--on-exit);text-decoration:underline}
+h1{font-size:clamp(2.1rem,7vw,var(--s5));line-height:1.02;letter-spacing:-.025em;font-weight:700;max-width:14em;text-wrap:balance;margin:1.5rem 0 1.75rem}
+.issue h1{margin-bottom:.25rem}.span{color:var(--soft);margin-bottom:1.5rem}
+.filters{border-top:2px solid var(--ink);padding:.25rem 0}
+summary{cursor:pointer;font-weight:700;padding:.65rem 0;min-height:44px}#active{font-weight:400;color:var(--soft)}
+form{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,10.5rem),1fr));gap:.9rem;align-items:end;padding-bottom:1rem}
+label{display:grid;gap:.25rem;font-size:var(--s1);color:var(--soft);min-width:0}
+input,select,form button{font:inherit;font-size:1rem;color:var(--ink);background:var(--field);border:1px solid var(--edge);border-radius:0;padding:.55rem .6rem;min-height:44px;width:100%;min-width:0}
+.check{display:flex;align-items:center;gap:.5rem;min-height:44px;color:var(--ink);font-size:1rem}.check input{width:1.2rem;min-height:1.2rem;accent-color:var(--exit)}
+form button{cursor:pointer;background:none;border-color:var(--ink)}
+#count{color:var(--soft);font-size:var(--s1);padding:0 0 1rem}
+.day{display:grid;grid-template-columns:9.5rem minmax(0,1fr);column-gap:var(--gap);border-top:2px solid var(--ink);padding:1rem 0 0}
+.date{display:flex;gap:.5rem;align-items:flex-start;align-self:start;position:sticky;top:.5rem;font-weight:400}
+.num{font-size:var(--s5);font-weight:700;line-height:.8;letter-spacing:-.04em;font-variant-numeric:tabular-nums;padding-top:.15rem}
+.wd{font-size:var(--s1);line-height:1.25}
+.film{display:grid;grid-template-columns:3.5rem minmax(0,1fr) 14rem;gap:0 1rem;padding:0 0 1.25rem;margin-bottom:1.25rem;border-bottom:1px solid var(--rule)}
+.film:last-of-type{border:0;margin-bottom:.25rem}.film:target{box-shadow:-.5rem 0 0 var(--exit)}
+.time{font-variant-numeric:tabular-nums;font-size:var(--s3);line-height:1.25}
+h3{font-size:var(--s3);line-height:1.2;font-weight:700;overflow-wrap:anywhere}
+.by,.strand{color:var(--soft)}.by{margin-top:.1rem}.facts{margin-top:.35rem;display:flex;flex-wrap:wrap;gap:.1rem 1.1rem;font-size:var(--s1)}
+.note{margin-top:.4rem;max-width:34em}.venue{font-weight:700;line-height:1.5rem}.strand{font-size:var(--s1)}
+.links{display:flex;flex-wrap:wrap;gap:0 1rem;font-size:var(--s1);margin-top:.15rem}
+.links a{padding:.45rem 0}
+.empty{font-size:var(--s3);padding:2rem 0;border-top:2px solid var(--ink)}
+.issues{list-style:none;padding:0;margin:0}.issues li{border-top:2px solid var(--ink);padding:1rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}.issues a{font-size:var(--s4);font-weight:700;letter-spacing:-.02em}.issues span{color:var(--soft)}
+footer{box-shadow:none;margin-top:2rem;padding:1.25rem 1rem 3rem;display:grid;gap:1rem;color:var(--soft);font-size:var(--s1)}
+footer>p:first-child{border-top:2px solid var(--ink);padding-top:1.25rem}
+[hidden]{display:none!important}
+@media(max-width:46rem){.day{grid-template-columns:1fr}.date{position:sticky;top:0;background:var(--paper);padding:.5rem 0 .6rem;z-index:1;align-items:center}.num{font-size:2.5rem;padding:0}.wd br{display:none}.wd{font-size:1rem}
+.film{grid-template-columns:3.5rem minmax(0,1fr)}.where{grid-column:2;margin-top:.5rem}.film:target{box-shadow:-.4rem 0 0 var(--exit)}html{scroll-padding-top:5rem}}
+@media print{.filters,.exit,.links,footer,#count{display:none!important}.day{break-inside:avoid}}
+.facts .unstated{color:var(--soft);font-style:italic}
+.facts .ns-check{font-style:italic}
+/* homepage: Sara's introduction, set like the opening note of a printed programme */
+.lede{display:grid;gap:.6rem;max-width:38em;font-size:var(--s3);line-height:1.4;margin:-.5rem 0 1.25rem}.lede p+p{font-size:var(--s2);color:var(--soft)}
+.current{margin:0 0 1.75rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem}.current a{font-weight:700;font-size:var(--s2);padding:.4rem 0}.current a::after{content:" \2192"}
+/* cinema pages */
+.de{font-size:var(--s3);color:var(--soft);margin:-1.25rem 0 1.5rem}
+.venue-facts{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:.55rem var(--gap);margin:0 0 2rem;max-width:44rem;border-top:2px solid var(--ink);padding-top:1rem}
+.venue-facts dt{color:var(--soft);font-size:var(--s1);padding-top:.15rem}.venue-facts dd{margin:0}.venue-facts dd a{margin-left:.25rem}.venue-facts dd a:first-child{margin-left:0}
+.section{font-size:var(--s3);margin:0 0 .75rem}
+.venues li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 11rem;gap:.25rem var(--gap)}.venues li>span:last-child{text-align:right}.venues a{font-size:var(--s3)}.venues .addr{color:var(--ink)}
+.credits{font-size:.8rem}
+footer .nav{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+.cinema .where .venue{display:none}
+@media(max-width:46rem){header{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.5rem 1rem}.mast{grid-column:1/-1}.top{gap:1rem;white-space:nowrap}header>.exit .long{display:none}.exit{padding:.5rem .7rem;font-size:var(--s1);justify-self:end}
+.venues li>span:last-child{text-align:left}
+.venues li{grid-template-columns:1fr}.venue-facts{grid-template-columns:1fr;gap:.1rem}.venue-facts dd{margin-bottom:.6rem}.lede{font-size:1.1rem}}
+
+/* ── accessibility: larger targets on touch screens, no motion for those who ask ── */
+@media(pointer:coarse){.links>a{padding:.75rem 0;display:inline-block}.top a{padding:.75rem 0}footer .nav a{padding:.5rem 0;display:inline-block}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+h3 a{text-decoration-thickness:1px;text-decoration-color:var(--rule)}h3 a:hover{text-decoration-color:currentColor}
+/* who puts it on: a film club's screening reads as a screening, with its people named */
+.club{margin-top:.3rem;max-width:34em}.club a{font-weight:700}
+.where .addr{display:block;font-size:var(--s1);font-weight:400;color:var(--soft)}
+.lede-s{max-width:36em;font-size:var(--s3);line-height:1.4;margin:-.75rem 0 1.5rem}
+.listed{border-left:4px solid var(--exit);background:var(--field);padding:.9rem 1.1rem;margin:0 0 2rem;max-width:44rem}.listed h2{font-size:var(--s3);margin-bottom:.3rem}
+.before{list-style:none;padding:0;margin:0 0 2rem}.before li{padding:.4rem 0;border-bottom:1px solid var(--rule)}
+.venue-facts .when{color:var(--soft);font-size:var(--s1)}
+button.link{font:inherit;color:inherit;background:none;border:0;padding:.3rem 0;text-decoration:underline;text-underline-offset:.18em;cursor:pointer;min-height:0;width:auto}
+/* ── near me: the table and the map read as one programme ── */
+.near{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"form map" "list map";grid-template-rows:auto 1fr;gap:0 var(--gap);align-items:start;border-top:2px solid var(--ink)}
+.near-controls{grid-area:form;display:grid;gap:.85rem;grid-template-columns:none;padding:1rem 0}
+.near-controls fieldset{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem}.near-controls legend{font-weight:700;padding:0 0 .5rem}
+.near-controls fieldset label{position:relative;display:grid;place-items:center;text-align:center;min-height:48px;padding:.25rem .4rem;border:1px solid var(--edge);background:var(--field);color:var(--ink);font-size:1rem;line-height:1.15}
+.near-controls fieldset input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;min-height:0;cursor:pointer}
+.near-controls fieldset label:has(input:checked){background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:700}
+.near-controls fieldset label:has(input:focus-visible){outline:3px solid var(--exit);outline-offset:2px}
+.start-from{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.5rem}.start-from label{display:block}
+.near-controls .exit{border:0;font:inherit;font-weight:700;cursor:pointer;min-height:44px;padding:.5rem 1rem}.near-controls .exit:hover{text-decoration:none;filter:brightness(1.1)}
+.where-note{color:var(--soft);font-size:var(--s1)}.where-note:empty{display:none}
+.map-wrap{grid-area:map;position:sticky;top:1rem;padding-top:1rem}#map{height:calc(100vh - 7rem);min-height:22rem;background:#e4e7e8;border:2px solid var(--ink)}
+.table-wrap{grid-area:list}.count{color:var(--soft);font-size:var(--s1);margin:0 0 .5rem}
+.map-key{font-size:var(--s1);color:var(--soft);margin-top:.5rem;display:flex;flex-wrap:wrap;gap:.2rem 1rem}.map-key>span{white-space:nowrap}.map-key>span:last-child{white-space:normal}
+.pin-k{display:inline-block;width:.9rem;height:.9rem;border-radius:50%;background:var(--exit);vertical-align:-.1rem}.pin-k.club{background:var(--paper);box-shadow:inset 0 0 0 3px var(--exit)}
+.only{margin-top:.5rem;font-weight:700}
+.pin{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#c8102e;color:#fff;font:700 15px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;box-shadow:0 0 0 2px #fff,0 1px 4px #0006}
+.pin.club{background:#fff;color:#0b0d0e;box-shadow:inset 0 0 0 4px #c8102e,0 0 0 2px #fff,0 1px 4px #0006}
+.pin.on,.pin.hot{box-shadow:0 0 0 3px #0b0d0e,0 0 0 6px #fff;transform:scale(1.12)}.pin.club.on,.pin.club.hot{box-shadow:inset 0 0 0 4px #c8102e,0 0 0 3px #0b0d0e,0 0 0 6px #fff}
+.you{display:block;width:18px;height:18px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 3px var(--paper),0 0 0 6px color-mix(in srgb,var(--ink) 35%,transparent)}
+.leaflet-container{font:inherit}.leaflet-container a{color:inherit}.leaflet-marker-icon:focus-visible{outline:3px solid #0b0d0e;outline-offset:3px;border-radius:50%}
+#map.plain .leaflet-tile-pane{filter:grayscale(1) contrast(.9) brightness(1.05)}
+@media(prefers-color-scheme:dark){#map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.8) contrast(1.1)}#map{background:#1b1f21}}
+.near-table{width:100%;border-collapse:collapse}
+.near-table th{text-align:left;font-size:var(--s1);color:var(--soft);font-weight:400;padding:.3rem .75rem .3rem 0;border-bottom:2px solid var(--ink)}
+.near-table td{padding:.75rem .75rem .75rem 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.near-table .t{width:5.5rem;font-variant-numeric:tabular-nums}.near-table .t .on{display:block;font-size:var(--s1);color:var(--soft)}.near-table .t time{font-size:var(--s3);font-weight:700}
+.near-table .ttl{font-weight:700;font-size:1.125rem;line-height:1.25;display:inline-block;padding:.1rem 0}
+.near-table .pl{display:block;margin-top:.15rem}.near-table .sub{display:block;font-size:var(--s1);color:var(--soft)}
+.near-table .d{width:6.5rem;text-align:right;padding-right:0;font-variant-numeric:tabular-nums;font-weight:700}.near-table .d .sub{font-weight:400}
+.near-table:not(.measured) .d{display:none}
+.near-table tbody tr:hover,.near-table tbody tr:focus-within{background:var(--field)}
+.top .short{display:none}
+@media(max-width:52rem){.near{grid-template-columns:1fr;grid-template-areas:"form" "map" "list";grid-template-rows:none}.map-wrap{position:static;padding-top:0;margin-bottom:1rem}#map{height:min(40vh,20rem);min-height:15rem}}
+@media(max-width:46rem){header{grid-template-columns:1fr auto;gap:.5rem 1rem}.mast{grid-column:1;grid-row:1}header>.exit{grid-column:2;grid-row:1;align-self:start}
+.top{grid-column:1/-1;grid-row:2;flex-wrap:nowrap;gap:1.1rem;white-space:nowrap}.top .long{display:none}.top .short{display:inline}
+.near-table .t{width:4.6rem}.near-table .d{width:5.2rem}.lede-s{font-size:1.1rem;margin-top:-1rem}.start-from .exit{padding:.5rem .8rem}}
+.map-wrap .skip:focus{display:inline-block;margin-bottom:.5rem;font-weight:700;padding:.4rem 0}#near-list:focus{outline:none}
+
+/* add to calendar, share: small menus that open in place, one at a time */
+.links{align-items:baseline}.menu{display:inline-block}.menu[open]{flex-basis:100%}
+.menu summary{list-style:none;display:inline-block;font-weight:400;min-height:0;padding:.45rem 0;text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.menu summary::-webkit-details-marker{display:none}.menu summary::after{content:" \25BE";text-decoration:none;display:inline-block;margin-left:.15rem}.menu[open] summary::after{content:" \25B4"}
+.menu summary:hover{color:var(--exit)}
+.menu ul{list-style:none;margin:.25rem 0 .5rem;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.menu li a,.menu li button{display:inline-flex;align-items:center;min-height:44px;padding:0 .8rem;border:1px solid var(--edge);background:var(--field);color:var(--ink);font:inherit;font-size:var(--s1);text-decoration:none;cursor:pointer}
+.menu li a:hover,.menu li button:hover{border-color:var(--ink);color:var(--ink)}
+@media(pointer:coarse){.menu summary{padding:.75rem 0}}
+@media print{.menu{display:none!important}}
+.links{column-gap:1.4rem}
+/* cinema pages: the photo and the map. Photos in grey, like the Stamen map, so green stays the one colour */
+.venue-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"facts photo" "map photo";grid-template-rows:auto 1fr;gap:var(--gap);align-items:start;margin-bottom:2.5rem}
+.venue-top .venue-facts{margin:0;grid-area:facts}.venue-photo{grid-area:photo}.place-map{grid-area:map;align-self:stretch;min-height:16rem}
+.venue-top:not(:has(.venue-photo)){grid-template-areas:"facts map";grid-template-rows:auto}
+.from{max-width:23rem;font-style:italic}
+.place-map.leaflet-container .leaflet-control-attribution,#map.leaflet-container .leaflet-control-attribution{background:color-mix(in srgb,var(--paper) 85%,transparent);color:var(--soft)}.place-map .leaflet-control-attribution a,#map .leaflet-control-attribution a{color:inherit}
+.venue-photo{margin:0}.venue-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;filter:grayscale(1) contrast(1.05);border:2px solid var(--ink)}
+.venue-photo figcaption{font-size:.8rem;color:var(--soft);margin-top:.35rem}.venue-photo figcaption a{color:inherit}
+.place-map{background:#e4e7e8;border:2px solid var(--ink)}.place-map.plain .leaflet-tile-pane{filter:grayscale(1) contrast(.9) brightness(1.05)}
+@media(prefers-color-scheme:dark){.place-map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.8) contrast(1.1)}.place-map{background:#1b1f21}}
+.pin.dot{width:26px;height:26px}
+.venues li{grid-template-columns:6rem minmax(0,1fr) minmax(0,1fr) 11rem;align-items:center}
+.thumb{margin:0;width:6rem}.thumb img{display:block;width:6rem;height:4.25rem;object-fit:cover;filter:grayscale(1) contrast(1.05)}.thumb.none{display:block;height:4.25rem;background:var(--rule)}
+.photo-note{font-size:.8rem;color:var(--soft);margin-top:1.5rem}
+/* the newsletter, inside the site */
+.letter{margin:3rem 0 1rem;border-top:2px solid var(--ink);padding-top:1rem}.letter h2{font-size:var(--s4);letter-spacing:-.02em;margin:0 0 1rem}
+.letter-in{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:var(--gap);align-items:start}
+.posts{list-style:none;margin:0;padding:0;display:grid;gap:1.25rem}.posts a{font-weight:700;font-size:var(--s3);text-decoration-color:var(--exit)}
+.posts time{display:block;color:var(--soft);font-size:var(--s1);margin:.15rem 0 .3rem}.posts p{margin:0;max-width:38em;color:var(--soft)}
+.substack{display:block;width:100%;height:320px;border:2px solid var(--ink);background:#fff}.sign p{margin:.6rem 0 0;font-weight:700}.sign p a::after{content:" \2192"}
+@media(max-width:46rem){.venue-top,.letter-in{grid-template-columns:1fr}.venue-top,.venue-top:not(:has(.venue-photo)){grid-template-areas:"photo" "facts" "map";grid-template-rows:auto}.venue-photo img{aspect-ratio:3/2}.from{max-width:none}.venues li{grid-template-columns:5rem minmax(0,1fr);gap:.1rem .9rem}.venues li>.thumb{grid-row:span 3;width:5rem}.thumb img,.thumb.none{width:5rem;height:5rem}.venues li>*:not(.thumb){grid-column:2}.place-map{min-height:13rem;height:13rem}}
+@media(prefers-color-scheme:dark){#map.plain .leaflet-tile-pane,.place-map.plain .leaflet-tile-pane{filter:grayscale(1) invert(1) brightness(.85) contrast(1.05)}}
+/* glimpses: pictures from the newsletter, a strip to swipe. Grey like the rest; colour when looked at */
+.glimpses{margin:0 0 1.5rem}.glimpses-head{display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:.75rem}.glimpses h3{font-size:var(--s3);margin:0}
+.glimpses-nav{display:flex;gap:.5rem;margin:0}.glimpses-nav button{width:44px;height:44px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-family:inherit;font-weight:700;font-size:1.2rem;line-height:1;cursor:pointer}
+.glimpses-nav button:hover{background:var(--exit);border-color:var(--exit);color:var(--on-exit)}.glimpses-nav button:disabled{opacity:.35;cursor:default;background:var(--paper);border-color:var(--ink);color:var(--ink)}
+.strip{list-style:none;margin:0;padding:0 0 .75rem;display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,22rem);gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin}
+.strip li{scroll-snap-align:start}.strip figure{margin:0}.strip a{text-decoration:none}
+.strip img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--ink);filter:grayscale(1) contrast(1.05);transition:filter .3s}
+.strip li:hover img,.strip li:focus-within img{filter:none}
+.strip figcaption{font-size:var(--s1);color:var(--soft);margin-top:.4rem;display:grid;gap:.1rem}.strip .cap{color:var(--ink)}.strip figcaption a{text-decoration:underline;text-decoration-color:var(--exit)}
+@media(prefers-reduced-motion:reduce){.strip img{transition:none}}
+
+/* ── the voice: serif for Sara's words, headlines and film titles ── */
+h1,.letter blockquote,.lede,.issues a,.section,.letter-h,.pick h2,.posts a,.month caption,.glimpses h3,.talk h2{font-family:var(--serif)}
+h1{font-weight:600;letter-spacing:-.015em;line-height:1.02}
+.film h3,.near-table .ttl{font-family:var(--serif);font-weight:600;font-size:1.3rem;letter-spacing:-.005em}
+.lede{font-size:1.35rem;line-height:1.35}.lede p+p{font-family:var(--sans);font-size:var(--s2)}
+.from{font-family:var(--serif);font-size:1rem}
+.span{font-family:var(--serif);font-size:1.2rem;font-style:italic;max-width:40em}
+.issues a{font-weight:600}.section{font-weight:600;font-size:1.5rem}
+.site span{font-family:var(--serif);font-weight:600;font-size:1.45rem;letter-spacing:-.01em}
+/* ── Sara's letter on a month's guide: the opening, large, in her own formatting ── */
+.letter{margin:0 0 2rem;max-width:44rem}
+.letter blockquote{margin:0;font-size:clamp(1.3rem,2.6vw,1.65rem);line-height:1.38;position:relative;padding-left:1.6rem;border-left:3px solid var(--pencil)}
+.letter blockquote p{margin:0 0 .7em}.letter blockquote p:last-child{margin:0}
+.letter blockquote p:first-child::before{content:"\201C";position:absolute;left:-.15em;top:-.38em;font-size:4.2rem;line-height:1;color:var(--pencil)}
+.letter blockquote p:last-child::after{content:"\201D"}
+.letter em a,.pick em a{text-decoration-color:var(--pencil);text-decoration-thickness:2px}
+.byline{font-size:var(--s1);color:var(--soft);margin-top:.9rem;padding-left:1.6rem}
+.byline .who{font-variant-caps:all-small-caps;letter-spacing:.06em;font-weight:700;color:var(--ink);font-size:1.05rem}
+.read-on{margin:-.5rem 0 2.5rem;font-weight:700}.read-on a::after{content:" \2192"}
+/* ── her one recommendation, in the red pencil frame of her note ── */
+.pick{position:relative;max-width:40rem;margin:0 0 2.5rem;padding:1.6rem 1.9rem 1.5rem;background:var(--field)}
+.pick::before{content:"";position:absolute;inset:-6px -8px;pointer-events:none;background:url(frame.svg) center/100% 100% no-repeat}
+.pick h2{font-size:1.15rem;font-style:italic;font-weight:500;color:var(--soft);margin:0 0 .4rem}
+.pick-body{font-family:var(--serif);font-size:1.4rem;line-height:1.35}.pick-body p{margin:0 0 .5em}.pick-body p:last-child{margin:0}
+.pick-more{font-size:var(--s1);color:var(--soft);margin-top:.9rem}.pick-more a{font-weight:700;color:var(--ink)}.pick-more a::after{content:" \2192"}
+@media(prefers-color-scheme:dark){.pick::before{filter:brightness(1.25)}}
+/* ── the month at a glance ── */
+.month{width:100%;border-collapse:collapse;table-layout:fixed;margin:0 0 2.5rem;font-size:var(--s1)}
+.month caption{text-align:left;font-size:1.5rem;font-weight:600;padding-bottom:.6rem;border-bottom:2px solid var(--ink)}
+.month th{font-weight:400;color:var(--soft);text-align:left;padding:.5rem .4rem .3rem;font-size:.85rem}.month abbr{text-decoration:none}
+.month td{vertical-align:top;border-top:1px solid var(--rule);padding:.35rem .4rem .6rem;height:6.2rem}
+.month tr.quiet td{height:2.4rem}
+.month td.out{background:transparent;border-top-color:transparent}
+.month .n{font-variant-numeric:tabular-nums;font-weight:700;color:var(--soft)}.month .has .n{color:var(--ink)}
+.month .cday{text-decoration:none;display:flex;justify-content:space-between;align-items:center}.month .dots{color:var(--exit);font-size:.55rem;letter-spacing:.1em;display:none}
+.month .today{box-shadow:inset 0 3px 0 var(--exit)}.month .past{opacity:.55}
+.ctitles{list-style:none;margin:.25rem 0 0;padding:0;display:grid;gap:.2rem}.ctitles a{font-family:var(--serif);font-size:.92rem;line-height:1.15;text-decoration:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ctitles a:hover{text-decoration:underline}.ctitles .more{color:var(--soft);font-size:.8rem}
+.list-h{margin-top:.5rem}
+@media(max-width:46rem){.month td{height:3.4rem;padding:.3rem .2rem}.month tr.quiet td{height:2.2rem}.ctitles{display:none}.month .dots{display:block}.month .cday{flex-direction:column;align-items:flex-start;gap:.15rem}}
+/* ── sharing as icons ── */
+.menu.share ul{gap:.25rem}.menu.share li a,.menu.share li button{border:0;background:none;width:44px;min-height:44px;padding:0;justify-content:center;border-radius:50%;color:var(--ink)}
+.menu.share li a:hover,.menu.share li button:hover,.menu.share li button.done{background:var(--field);color:var(--exit)}
+.menu .said{align-self:center;font-size:var(--s1);color:var(--soft);padding-left:.3rem}.menu .said:empty{display:none}
+.ico{display:block}
+/* ── the foot of every page: talk to us, and where else to find the newsletter ── */
+.talk{border-top:2px solid var(--ink);padding-top:1.25rem;display:grid;gap:.6rem;max-width:40rem;color:var(--ink)}
+.talk h2{font-size:1.45rem;font-weight:600;line-height:1.2}
+.feedback{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem .75rem;align-items:end;padding:0}.feedback label{grid-column:1/-1;font-size:var(--s1)}
+.feedback textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--field);border:1px solid var(--edge);padding:.6rem;min-height:5rem;resize:vertical;width:100%}
+.feedback button{background:var(--exit);color:var(--on-exit);border:0;font-weight:700;width:auto;padding:.7rem 1rem;min-height:44px}
+.talk-alt{font-size:var(--s1);color:var(--soft)}
+.social{list-style:none;margin:0;padding:0;display:flex;gap:.4rem}.social a{display:grid;place-items:center;width:44px;height:44px;color:var(--ink);border:1px solid var(--rule);border-radius:50%}
+.social a:hover{color:var(--exit);border-color:var(--exit)}
+@media(max-width:46rem){.feedback{grid-template-columns:1fr}.feedback button{justify-self:start}}

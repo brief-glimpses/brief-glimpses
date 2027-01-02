@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brief Glimpses//Vienna screenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:screening-602-202612291600@brief-glimpses.github.io
+DTSTAMP:20270102T051627Z
+DTSTART:20261229T150000Z
+DTEND:20261229T170000Z
+SUMMARY:Labyrinth at Admiral Kino
+LOCATION:Admiral Kino\, Burggasse 119\, 1070 Wien
+GEO:48.20415;16.33871
+URL:https://brief-glimpses.github.io/brief-glimpses/films/labyrinth-1986/
+DESCRIPTION:Labyrinth (Jim Henson\, 1986)\nOmdU (German subtitles)\, Nonsto
+ p\nLength not stated by the cinema: two hours are blocked in your calendar
+ .\nFilm page: https://brief-glimpses.github.io/brief-glimpses/films/labyri
+ nth-1986/\nCinema page: https://www.admiralkino.at/produktion/labyrinth/\n
+ Tickets: https://tickets.stadtkinowien.at/seatselection?show_id=2341&locat
+ ion_id=2\nTimes can change: check the cinema’s own programme. Chosen by 
+ Brief Glimpses.
+END:VEVENT
+END:VCALENDAR
